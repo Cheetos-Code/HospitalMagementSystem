@@ -1,0 +1,6 @@
+@HospitalMangementSystem.PresentationLayer_HostAddress = http://localhost:5241
+
+GET {{HospitalMangementSystem.PresentationLayer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

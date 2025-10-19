@@ -1,0 +1,11 @@
+# Ignore Visual Studio temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
